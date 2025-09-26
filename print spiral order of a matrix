@@ -15,7 +15,7 @@ int main() {
 	        
 	    }
 	        right--;
-	   
+	   // dfdfgit
 	    if(top<=bottom){
 	    for(int j=right;j>=left;j--){
 	        cout<<r[bottom][j]<<" ";
